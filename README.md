@@ -1,8 +1,8 @@
 # Firmenbuch für Claude (Plugin)
 
-> English: the official Austrian company register (Firmenbuch) and the German commercial register (Handelsregister) inside Claude, via the MCP server at `mcp.agentic-firmenbuch.at`, with fourteen German skills: nine workflows (screen, deep-dive, peers, person search, watch, CSV, research into Excel, succession screening, market-segment overview) and five output formats (standardised company card, multi-year balance-sheet table, key-figure chart from a fixed template, sector comparison, data rules), plus `BEST_PRACTICES.md`. The product and its users are German-speaking, so this README is in German.
+> English: Longlist (https://www.longlistdata.com) brings the official Austrian company register (Firmenbuch) and the German commercial register (Handelsregister) into Claude, via the MCP server at `mcp.agentic-firmenbuch.at`, with fourteen German skills: nine workflows (screen, deep-dive, peers, person search, watch, CSV, research into Excel, succession screening, market-segment overview) and five output formats (standardised company card, multi-year balance-sheet table, key-figure chart from a fixed template, sector comparison, data rules), plus `BEST_PRACTICES.md`. The product and its users are German-speaking, so this README is in German.
 
-Dieses Plugin verbindet Claude mit dem **österreichischen Firmenbuch** und dem **deutschen
+Dieses Plugin von **Longlist** verbindet Claude mit dem **österreichischen Firmenbuch** und dem **deutschen
 Handelsregister** über den MCP-Server `https://mcp.agentic-firmenbuch.at/mcp` und bringt vierzehn
 deutsche Skills mit: neun Arbeitsabläufe, die Claude zeigen, welche Werkzeuge in welcher
 Reihenfolge zu verwenden sind, und fünf Ausgabeformate, die jede Antwort gleich aufbauen, damit
@@ -33,7 +33,7 @@ claude --plugin-dir ./firmenbuch-claude-plugin
 ```
 
 Beim ersten Datenaufruf öffnet Claude die Anmeldung per E-Mail-Code (OAuth, kein API-Key). Anleitung
-mit Bildern: https://www.agentic-firmenbuch.at/cowork.html
+mit Bildern: https://www.longlistdata.com/cowork.html
 
 ## Skills
 
@@ -89,16 +89,16 @@ hinaus zwei Pläne, monatlich kündbar: **Solo** für 29 € netto im Monat mit 
 79 € netto im Monat mit beliebig vielen Firmen im Rahmen der Fair Use, dazu Originaldokumente
 (Jahresabschluss im Volltext, Registerauszug als PDF), Peer-Suche und registerweite Statistik.
 Verbindungstest, Feldreferenz und `get_my_usage` bleiben immer frei. Aktuelle Preise:
-https://www.agentic-firmenbuch.at/preise.html
+https://www.longlistdata.com/preise.html
 
 ## Daten und Datenschutz
 
 Das Plugin enthält keinen Code, der auf dem Rechner läuft, und keine Daten. Es sendet die Anfragen
 von Claude (Suchbegriffe, Filter, Firmen-IDs) ausschließlich an `mcp.agentic-firmenbuch.at`; die
 Anmeldung läuft per OAuth über dieselbe Adresse. Datenschutzerklärung:
-https://www.agentic-firmenbuch.at/datenschutz.html
+https://www.longlistdata.com/datenschutz.html
 
-Support: jakob@agentic-firmenbuch.at · Impressum: https://www.agentic-firmenbuch.at/impressum.html
+Support: support@longlistdata.com · Impressum: https://www.longlistdata.com/impressum.html · Longlist im Browser: https://app.longlistdata.com
 
 ## Lizenz
 

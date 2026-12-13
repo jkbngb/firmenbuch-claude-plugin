@@ -1,14 +1,14 @@
 {
   "name": "firmenbuch",
   "displayName": "Firmenbuch",
-  "version": "1.1.7",
-  "description": "Österreichisches Firmenbuch und deutsches Handelsregister für KI-Agenten: Stammdaten, Bilanzen, Kennzahlen",
+  "version": "1.1.8",
+  "description": "Longlist: österreichisches Firmenbuch und deutsches Handelsregister für KI-Agenten, mit Stammdaten, Bilanzen und Kennzahlen",
   "author": {
-    "name": "Agentic First",
-    "email": "jakob@agentic-firmenbuch.at",
-    "url": "https://www.agentic-firmenbuch.at"
+    "name": "Longlist",
+    "email": "support@longlistdata.com",
+    "url": "https://www.longlistdata.com"
   },
-  "homepage": "https://www.agentic-firmenbuch.at/cowork.html",
+  "homepage": "https://www.longlistdata.com/cowork.html",
   "repository": "https://github.com/jkbngb/firmenbuch-claude-plugin",
   "license": "MIT",
   "keywords": [
@@ -23,5 +23,5 @@
     "mcp"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.agentic-firmenbuch.at/datenschutz.html"
+  "privacyPolicyUrl": "https://www.longlistdata.com/datenschutz.html"
 }

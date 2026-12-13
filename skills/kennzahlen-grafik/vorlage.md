@@ -76,7 +76,7 @@ const DATA = {
 <script>
 (function () {
   const NS = "http://www.w3.org/2000/svg";
-  const COLORS = ["#0A6B3D", "#3FBF7F", "#0E8F52", "#9AA79D", "#17211C", "#5F6F65"];  // Agentic Firmenbuch: Grün-Rampe, Grau-Grün, Tinte
+  const COLORS = ["#0A6B3D", "#3FBF7F", "#0E8F52", "#9AA79D", "#17211C", "#5F6F65"];  // Palette: Grün-Rampe, Grau-Grün, Tinte
   const COLOR_OF = { "Eigenkapital": "#3FBF7F", "Eigenkapitalquote": "#3FBF7F" };
   const fmt = (v, d) => v == null ? "–" : v.toLocaleString("de-DE", { minimumFractionDigits: d, maximumFractionDigits: d });
   const el = (t, a, txt) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (txt != null) e.textContent = txt; return e; };
