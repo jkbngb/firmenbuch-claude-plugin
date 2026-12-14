@@ -1,7 +1,7 @@
 {
-  "name": "firmenbuch",
+  "name": "longlist",
   "displayName": "Longlist",
-  "version": "1.1.10",
+  "version": "1.2.0",
   "description": "Longlist: österreichisches Firmenbuch und deutsches Handelsregister für KI-Agenten, mit Stammdaten, Bilanzen und Kennzahlen",
   "author": {
     "name": "Longlist",
