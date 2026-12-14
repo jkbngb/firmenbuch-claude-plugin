@@ -23,7 +23,7 @@ Nach der Freigabe im Claude-Verzeichnis: das Plugin in claude.ai hinzufügen (Ve
 oder in Claude Code:
 
 ```
-claude plugin install firmenbuch@claude-plugins-official
+claude plugin install longlist@claude-plugins-official
 ```
 
 Aus diesem Repository direkt (eine Sitzung, zum Testen):
